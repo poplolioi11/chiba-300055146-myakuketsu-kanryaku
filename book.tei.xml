@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《脈訣簡略》（卷首題《脉譯簡略》，延寶八年，千葉大學附屬圖書館亥鼻分館，國書 300055146） / Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055146-myakuketsu-kanryaku/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「脈訣簡略」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055146">77934</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕標小字，以｜隔左右小行。閱讀本收 003–014、017–021。015、016 附紙與透字見逐幅註，重攝印文只讀 017。保留正文假名、合文、重文、圈點及旁批，略去訓點和純假名旁訓。圖中枝頭及連線見幅註。 ab represents one vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>脈訣簡略</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《脈訣簡略》（卷首題《脉譯簡略》，延寶八年，千葉大學附屬圖書館亥鼻分館，國書 300055146） / Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055146-myakuketsu-kanryaku/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「脈訣簡略」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055146">77934</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕標小字，以｜隔左右小行。閱讀本收 003–014、017–021。015、016 附紙與透字見逐幅註，重攝印文只讀 017。保留正文假名、合文、重文、圈點及旁批，略去訓點和純假名旁訓。圖中枝頭及連線見幅註。 ab represents one vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>脈訣簡略</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/1"/>
-<ab xml:id="c002L01" type="label" n="L01">脉<unclear>訣</unclear>簡略</ab>
+<ab xml:id="c002L01" type="label" n="L01">脉<unclear>譯</unclear>簡畧</ab>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/2"/>
 <ab xml:id="c003L01" type="label" n="L01">脉<hi rend="small">ミヤク</hi>譯<hi rend="small">ヤク</hi>簡<hi rend="small">カン</hi>略<hi rend="small">リヤク</hi></ab>
-<ab xml:id="c003L02" type="column" n="L02">○知<hi rend="small">シル</hi><hi rend="small">二</hi>氣<hi rend="small">キ</hi>血<hi rend="small">ケツ</hi>之<hi rend="small">ノ</hi>虚<hi rend="small">キヨ</hi>實<hi rend="small">ジツ</hi><hi rend="small">一</hi>　私云氣トハ</ab>
+<ab xml:id="c003L02" type="column" n="L02">○知<hi rend="small">シル</hi><hi rend="small">二</hi>氣<hi rend="small">キ</hi>血<hi rend="small">ケツ</hi>之<hi rend="small">ノ</hi>虚<hi rend="small">キヨ</hi>實<hi rend="small">ジツヲ</hi><hi rend="small">一</hi>　私云氣トハ</ab>
 <ab xml:id="c003L03" type="column" n="L03">一身ノ陽<hi rend="small">ヤウ</hi>氣<hi rend="small">キ</hi>表<hi rend="small">ヘウ</hi>ヲメグリテ</ab>
 <ab xml:id="c003L04" type="column" n="L04">人ヲ守<hi rend="small">シユ</hi>護<hi rend="small">ゴ</hi>スル者ニテ候　故</ab>
 <ab xml:id="c003L05" type="column" n="L05">氣ハ外<hi rend="small">ホカ</hi>ヲ主<hi rend="small">ツカサト</hi>ル事ニテ候血トハ</ab>
 <ab xml:id="c003L06" type="column" n="L06">一身ノ陰<hi rend="small">ヰン</hi>也陰ハ裏<hi rend="small">ウチ</hi>ヲ流<hi rend="small">ナガレ</hi>テ内</ab>
 <ab xml:id="c003L07" type="column" n="L07">ヲ主ル者ニテ候虚トハウヅ</ab>
 <ab xml:id="c003L08" type="column" n="L08">ケタル心ニテ候タトヘハ物ナキ</ab>
-<ab xml:id="c003L09" type="column" n="L09">ヲムナシキト申候其<hi rend="small">ソノ</hi>如<hi rend="small">ゴトク</hi>ニ氣</ab>
+<ab xml:id="c003L09" type="column" n="L09">ヲムナシキト申候其<hi rend="small">ソノ</hi>ノ如<hi rend="small"><unclear>コ</unclear>トク</hi>ニ氣</ab>
 <ab xml:id="c003L10" type="column" n="L10">血ノスクナクナリ或<hi rend="small">アルヒハ</hi>ヘリ或減<hi rend="small">ゲン</hi></ab>
 <ab xml:id="c003L11" type="column" n="L11">ジタルヲハ虚ト申候　實トハ</ab>
 <ab xml:id="c003L12" type="column" n="L12">物ノアマリアル心ニテ候實ハ</ab>
-<ab xml:id="c003L13" type="column" n="L13">ミノルトヨミテクタモノ或ハ　五<hi rend="small">ゴ</hi></ab>
-<ab xml:id="c003L14" type="column" n="L14">穀<hi rend="small">コク</hi>ニイタルマテミノヨクハ<unclear>イ</unclear></ab>
+<ab xml:id="c003L13" type="column" n="L13">ミノルトヨミテクタモノ或ハ　五<hi rend="small"><unclear>コ</unclear></hi></ab>
+<ab xml:id="c003L14" type="column" n="L14"><unclear>穀</unclear><hi rend="small">コク</hi>ニイタルマテミノヨク<unclear>入</unclear><gap reason="illegible"/></ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/3"/>
 <ab xml:id="c004R01" type="column" n="R01">ヲミノルト申候其如ニ氣<unclear>血</unclear><gap reason="illegible"/></ab>
 <ab xml:id="c004R02" type="column" n="R02">ガアマリアル義也然レハ虚<unclear>實</unclear></ab>
-<ab xml:id="c004R03" type="column" n="R03">共<hi rend="small">トモ</hi>ニ病<hi rend="small">ヤマモ</hi>ト成<hi rend="small">ナル</hi>平人ハ虚レモセ<unclear>ス</unclear></ab>
-<ab xml:id="c004R04" type="column" n="R04">實レモセス是ヲ无<hi rend="small">ム</hi>病ノ人ト</ab>
+<ab xml:id="c004R03" type="column" n="R03">共<hi rend="small">トモ</hi>ニ病<hi rend="small">ヤマモ</hi>ト成<hi rend="small">ナル</hi>平人ハ虚シモセ<unclear>ス</unclear></ab>
+<ab xml:id="c004R04" type="column" n="R04">實シモセス是ヲ无<hi rend="small">ム</hi>病ノ人ト</ab>
 <ab xml:id="c004R05" type="column" n="R05">ハ申候</ab>
-<ab xml:id="c004R06" type="column" n="R06">○指<hi rend="small">ユビ</hi>ヲウケテ衛<hi rend="small">エイ</hi>ヲサグルニ指ノ</ab>
+<ab xml:id="c004R06" type="column" n="R06">○指<hi rend="small">ユビ</hi>ヲウケテ衛<hi rend="small">エ</hi>ヲサグルニ指ノ</ab>
 <ab xml:id="c004R07" type="column" n="R07">ハラニウカミ通<hi rend="small">トホル</hi>モノアリ是レ氣</ab>
 <ab xml:id="c004R08" type="column" n="R08">ノ往<hi rend="small">ユキ</hi>来<hi rend="small">キ</hi>也ソレヲ按<hi rend="small">ヲシ</hi>テミルニ</ab>
 <ab xml:id="c004R09" type="column" n="R09">力アリテソト大ナルハ氣ノ</ab>
@@ -56,10 +56,10 @@
 <ab xml:id="c005R07" type="column" n="R07">ニハヤキヲ數<hi rend="small">サク</hi>ト云テ熱<hi rend="small">ネツ</hi>氣<hi rend="small">キ</hi>ノ脉</ab>
 <ab xml:id="c005R08" type="column" n="R08">トス　私云六動ヨリ上ヲ數<hi rend="small">ト</hi>申</ab>
 <ab xml:id="c005R09" type="column" n="R09">候平脉ヨリ次第ニヲソキヲ</ab>
-<ab xml:id="c005R10" type="column" n="R10">遅<hi rend="small">チ</hi>脉ト申テ寒シタル脉トス</ab>
+<ab xml:id="c005R10" type="column" n="R10">遅<hi rend="small">チ</hi>脉ト申テ寒<unclear>シ</unclear>タル脉トス</ab>
 <ab xml:id="c005R11" type="column" n="R11">私云三動ノ脉ヲ遅脉トス</ab>
 <ab xml:id="c005R12" type="column" n="R12">○弁<hi rend="small">ベンス</hi><hi rend="small">二</hi>表<hi rend="small">ヘウ</hi>裏<hi rend="small">リ</hi>之寒熱<hi rend="small">ヲ</hi><hi rend="small">一</hi></ab>
-<ab xml:id="c005R13" type="column" n="R13">四動ノ平脉ニテモ實<hi rend="small">ジツ</hi>強<hi rend="small">キヤウ</hi>洪<hi rend="small">コウ</hi></ab>
+<ab xml:id="c005R13" type="column" n="R13">四動ノ平脉ニテモ實<hi rend="small">ジフ</hi>強<hi rend="small">キヤウ</hi>洪<hi rend="small">コウ</hi></ab>
 <ab xml:id="c005R14" type="column" n="R14">大ナルヲ熱脉トス　私云實強</ab>
 <ab xml:id="c005L01" type="column" n="L01">トハヲシテモウケ<hi rend="small">カメ</hi>テモ力<hi rend="small">チカラ</hi>アリテ</ab>
 <ab xml:id="c005L02" type="column" n="L02">ツヨキコトニテ候洪大トハオホ</ab>
@@ -69,12 +69,12 @@
 <ab xml:id="c005L06" type="column" n="L06">虚弱トハ力ナクシテウツケ</ab>
 <ab xml:id="c005L07" type="column" n="L07">ヨワキ脉ニテ候微<hi rend="small">ビ</hi>少トハカス</ab>
 <ab xml:id="c005L08" type="column" n="L08">カニチヰサキ脉ニテ候</ab>
-<ab xml:id="c005L09" type="column" n="L09">○六七動ウツテ浮<hi rend="small"><unclear>苛</unclear></hi>大<hi rend="small">麻</hi>ナルハ表<hi rend="small">外</hi></ab>
+<ab xml:id="c005L09" type="column" n="L09">○六七動ウツテ浮<hi rend="small"><unclear>昔</unclear></hi>大<hi rend="small">麻</hi>ナルハ表<hi rend="small">外</hi></ab>
 <ab xml:id="c005L10" type="column" n="L10">熱<hi rend="small"><unclear>崔</unclear></hi>發<hi rend="small">ウ</hi>散<hi rend="small">貴</hi>セヨ　私云浮大トハ</ab>
 <ab xml:id="c005L11" type="column" n="L11">ウヰテ大ナル脉也表熱トハ</ab>
-<ab xml:id="c005L12" type="column" n="L12">裏ハサノミ熱セ子トモ表力</ab>
+<ab xml:id="c005L12" type="column" n="L12">裏ハサノミ熱セ子トモ表<unclear>カ</unclear></ab>
 <ab xml:id="c005L13" type="column" n="L13">ツヨク熱シタルニヨツテ脉上ニ</ab>
-<ab xml:id="c005L14" type="column" n="L14">アラハレテウカビ浮<hi rend="small">フ</hi>大ナル也　<unclear>亦</unclear></ab>
+<ab xml:id="c005L14" type="column" n="L14">アラハレテウカビ浮<hi rend="small"><unclear>ク</unclear></hi>大ナル也　<unclear>亦</unclear></ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/5"/>
 <ab xml:id="c006R01" type="column" n="R01">發<hi rend="small">ハツ</hi>散<hi rend="small">サン</hi>トハ汗ヲ出ス事ニテ候</ab>
 <ab xml:id="c006R02" type="column" n="R02">○六七動ウツテ沈<hi rend="small">チン</hi>實<hi rend="small">シツ</hi>ナルハ裏<hi rend="small">危</hi></ab>
@@ -102,7 +102,7 @@
 <ab xml:id="c006L10" type="column" n="L10">ニアリトイヘリ畢<hi rend="small">ヒツ</hi>竟<hi rend="small">キヤウ</hi>寸関</ab>
 <ab xml:id="c006L11" type="column" n="L11">ノ脉ノ中ニ指<hi rend="small">ユヒ</hi>ヲ置是ヲ人迎</ab>
 <ab xml:id="c006L12" type="column" n="L12">ト意<hi rend="small">コヽロ</hi>得<hi rend="small">エ</hi>テヨク候カタ〱ヒト</ab>
-<ab xml:id="c006L13" type="column" n="L13">ヘニ大ナルハ氣<hi rend="small">キ</hi>口<hi rend="small">コウ</hi>ノ脉ニ對シ</ab>
+<ab xml:id="c006L13" type="column" n="L13">ヘニ大ナルハ氣<hi rend="small">キ</hi>口<hi rend="small">コウ</hi>ノ脉ニ對メノ</ab>
 <ab xml:id="c006L14" type="column" n="L14">云<unclear>亥</unclear><hi rend="small">コト</hi>也　氣口ノ脉ヨリ　<unclear>偏</unclear><hi rend="small">ヒトヘ</hi>ニ</ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/6"/>
 <ab xml:id="c007R01" type="column" n="R01">大ナルコト也外邪トハソトヨ</ab>
@@ -112,8 +112,8 @@
 <ab xml:id="c007R05" type="column" n="R05">寒湿散<hi rend="small">サン</hi>セヨソ貴莎圭广ノ</ab>
 <ab xml:id="c007R06" type="column" n="R06">類暑サマス連</ab>
 <ab xml:id="c007R07" type="column" n="R07">微山湿　道之通　独沢之類</ab>
-<ab xml:id="c007R08" type="column" n="R08">乾之木巴令蒼ノ類</ab>
-<ab xml:id="c007R09" type="column" n="R09">風發汗之外昔藐广莎</ab>
+<ab xml:id="c007R08" type="column" n="R08">乾之木巳令蒼ノ類</ab>
+<ab xml:id="c007R09" type="column" n="R09">風發汗之外苛<unclear>槐</unclear>广莎</ab>
 <ab xml:id="c007R10" type="column" n="R10">○右手ノ寸関ノ中間ヲ氣口ト</ab>
 <ab xml:id="c007R11" type="column" n="R11">云ナリ</ab>
 <ab xml:id="c007R12" type="column" n="R12">○カタ〱偏ニ大ナル　内傷ノ</ab>
@@ -132,43 +132,43 @@
 <ab xml:id="c007L11" type="column" n="L11">脾胃　术　宿　貴</ab>
 <ab xml:id="c007L12" type="column" n="L12">飲食傷</ab>
 <ab xml:id="c007L13" type="column" n="L13">宿食　ト　壳　兵</ab>
-<ab xml:id="c007L14" type="column" n="L14">喜<hi rend="small">キ｜ヨロコブ</hi>怒<hi rend="small">ド｜イカル</hi>憂<hi rend="small">ユウ｜ウレヘ</hi>思<hi rend="small">シ｜オモヒ</hi>悲<hi rend="small">ヒ｜カナシム</hi>恐<hi rend="small">キヨウ｜オソル</hi>驚<hi rend="small">キヤウ｜ヲドロク</hi></ab>
+<ab xml:id="c007L14" type="column" n="L14">喜<hi rend="small">キ｜ヨロコブ</hi>怒<hi rend="small">ド｜イカル</hi>憂<hi rend="small">ユウ｜ウレヘ</hi>思<hi rend="small">シ｜オモヒ</hi>悲<hi rend="small">ヒ｜カナシム</hi>恐<hi rend="small">キヨウ｜オソル</hi>驚<hi rend="small">キヤウ｜ヲト<unclear>ロク</unclear></hi></ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/7"/>
 <ab xml:id="c008R01" type="column" n="R01">散　ソ　貴　莎</ab>
 <ab xml:id="c008R02" type="column" n="R02">降　崔　兵　壳</ab>
 <ab xml:id="c008R03" type="column" n="R03">都氣煩也氣　補　氐　人　沈</ab>
 <ab xml:id="c008R04" type="column" n="R04">順　人　貴　苓</ab>
-<ab xml:id="c008R05" type="column" n="R05">○緊<hi rend="small">キン</hi>脉ノ有処ニテ痛ヲ知<hi rend="small">コト</hi></ab>
+<ab xml:id="c008R05" type="column" n="R05">○緊<hi rend="small">キン</hi>脉ノ有処ニテ痛ヲ知コト</ab>
 <ab xml:id="c008R06" type="column" n="R06">私云緊ハキビシヽトヨミ候キ</ab>
 <ab xml:id="c008R07" type="column" n="R07">ツク物ヲヒキサクガ如ニキビシ</ab>
 <ab xml:id="c008R08" type="column" n="R08">キ脉ニテ候也</ab>
-<ab xml:id="c008R09" type="column" n="R09">竹柴川圭<unclear>术</unclear>半壳圭</ab>
+<ab xml:id="c008R09" type="column" n="R09"><unclear>竹</unclear><unclear>柴</unclear>川圭<unclear>山</unclear>半壳圭</ab>
 <ab xml:id="c008R10" type="column" n="R10">左ノコヒシ左脇胸　痛</ab>
 <ab xml:id="c008R11" type="column" n="R11">寸　竹芐卒斤以爪垂斤</ab>
 <ab xml:id="c008R12" type="column" n="R12">左関緊目痛左脇左手　痛</ab>
-<ab xml:id="c008R13" type="column" n="R13">尺　左小股左腨痛</ab>
-<ab xml:id="c008R14" type="column" n="R14"><unclear>术</unclear>半良羗独以垂斤</ab>
-<ab xml:id="c008L01" type="column" n="L01">羗柴　吉外人</ab>
+<ab xml:id="c008R13" type="column" n="R13">尺　左小<unclear>腹</unclear>左<unclear>腿</unclear>痛</ab>
+<ab xml:id="c008R14" type="column" n="R14"><unclear>山</unclear>半良羗独以垂斤</ab>
+<ab xml:id="c008L01" type="column" n="L01">羗<unclear>柴</unclear>　吉外人</ab>
 <ab xml:id="c008L02" type="column" n="L02">右コレ咽<hi rend="small">イン</hi>痛</ab>
 <ab xml:id="c008L03" type="column" n="L03">寸　竹芐吉甘芍宿実圭独</ab>
 <ab xml:id="c008L04" type="column" n="L04">右関緊口中　痛右脇右手　痛</ab>
-<ab xml:id="c008L05" type="column" n="L05">尺　良茴独羗以爪巴</ab>
-<ab xml:id="c008L06" type="column" n="L06">右小股右眼足痛</ab>
+<ab xml:id="c008L05" type="column" n="L05">尺　良<unclear>茴</unclear>独羗以爪巴</ab>
+<ab xml:id="c008L06" type="column" n="L06">右小腹右眼足痛</ab>
 <ab xml:id="c008L07" type="column" n="L07">○弦<hi rend="small">ゲン</hi>脉有処ニテ狗<hi rend="small">コウ</hi>挛<hi rend="small">レン</hi>屈<hi rend="small">コツ</hi>伸<hi rend="small">シン</hi><hi rend="small">スヂヒキツリカヽミノブ</hi></ab>
-<ab xml:id="c008L08" type="column" n="L08">シカタキヲ知<hi rend="small">コト</hi>　私云弦ハ</ab>
+<ab xml:id="c008L08" type="column" n="L08">シカタキヲ知コト　私云弦ハ</ab>
 <ab xml:id="c008L09" type="column" n="L09">弓ノツルトヨム字ニテ候心ハ</ab>
 <ab xml:id="c008L10" type="column" n="L10">弦ノ字ノマヽナリツルヲハスガ</ab>
 <ab xml:id="c008L11" type="column" n="L11">如クウケテモヲシテモ力ア</ab>
 <ab xml:id="c008L12" type="column" n="L12">リテヒキハル脉也</ab>
 <ab xml:id="c008L13" type="column" n="L13">頭<hi rend="small">ウ</hi>項<hi rend="small">ナジ</hi>ヒキハリヒキツリカヘリ</ab>
-<ab xml:id="c008L14" type="column" n="L14">シガタシ</ab>
+<ab xml:id="c008L14" type="column" n="L14">ミガタシ</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/8"/>
-<ab xml:id="c009R01" type="column" n="R01">川止<unclear>术</unclear>崔</ab>
+<ab xml:id="c009R01" type="column" n="R01">川止<unclear>山</unclear>崔</ab>
 <ab xml:id="c009R02" type="column" n="R02">寸　カシラ痛</ab>
-<ab xml:id="c009R03" type="column" n="R03">関弦痃癖心股脇痛</ab>
-<ab xml:id="c009R04" type="column" n="R04">尺　羗<unclear>枳</unclear>宿圭斤半<unclear>术</unclear></ab>
-<ab xml:id="c009R05" type="column" n="R05">小股痛淋滞腰痛脚氣</ab>
-<ab xml:id="c009R06" type="column" n="R06">茴山竹車沢通牡仲羗巴</ab>
+<ab xml:id="c009R03" type="column" n="R03">関弦痃癖心腹脇痛</ab>
+<ab xml:id="c009R04" type="column" n="R04">尺　羗<unclear>秖</unclear>宿圭斤半<unclear>山</unclear></ab>
+<ab xml:id="c009R05" type="column" n="R05">小腹痛淋澁腰痛脚氣</ab>
+<ab xml:id="c009R06" type="column" n="R06"><unclear>茴</unclear>山竹車沢通牡仲羗巳</ab>
 <ab xml:id="c009R07" type="column" n="R07">○診<hi rend="small">シン</hi>脉<hi rend="small">ノ</hi>知瘕<hi rend="small">カ</hi>癥<hi rend="small">チヨウ</hi>積聚<hi rend="small">ヲ</hi></ab>
 <ab xml:id="c009R08" type="column" n="R08">常ヨリ脉スコシヲソクシテ時</ab>
 <ab xml:id="c009R09" type="column" n="R09">々一動ツヽキルヽヲ結脉ト云</ab>
@@ -180,10 +180,10 @@
 <ab xml:id="c009L01" type="column" n="L01">單<hi rend="small">タン</hi>伏<hi rend="small">フク</hi>ト云両方ナガラ脉无<hi rend="small">ヲ</hi>　双伏<hi rend="small">ト</hi>云也</ab>
 <ab xml:id="c009L02" type="column" n="L02">左伏脉アラハ左<hi rend="small">ニ</hi>積<hi rend="small">シヤク</hi>アルヘシ</ab>
 <ab xml:id="c009L03" type="column" n="L03"><hi rend="small">此｜我</hi>　右伏脉アラハ右<hi rend="small">ニ</hi>積アルヘシ</ab>
-<ab xml:id="c009L04" type="column" n="L04"><hi rend="small">苦｜芍</hi>　<hi rend="small">多｜我</hi>　両手ニ結<hi rend="small">ケツ</hi>伏<hi rend="small">フツ</hi>アラハ腹ノ</ab>
+<ab xml:id="c009L04" type="column" n="L04"><hi rend="small">苦｜芍</hi>　<hi rend="small">彡｜我</hi>　両手ニ結<hi rend="small">ケツ</hi>伏<hi rend="small">フク</hi>アラハ腹ノ</ab>
 <ab xml:id="c009L05" type="column" n="L05">マシ中ニ　積アリト知ベシ　我勺牛</ab>
 <ab xml:id="c009L06" type="column" n="L06">麹兵ト木</ab>
-<ab xml:id="c009L07" type="column" n="L07">○知<hi rend="small">ル</hi><hi rend="small">二</hi>痰<hi rend="small">タン</hi><hi rend="small">ノ</hi>鬱<hi rend="small">ウツ</hi>結<hi rend="small">ケツ</hi><hi rend="small">ノ</hi>所在<hi rend="small">ヲ</hi><hi rend="small">一</hi>　私云　痰<hi rend="small">タン</hi></ab>
+<ab xml:id="c009L07" type="column" n="L07">○知<hi rend="small">ル</hi><hi rend="small">二</hi>痰<hi rend="small">タン</hi><hi rend="small">ノ</hi><unclear>爵</unclear><hi rend="small">ウツ</hi>結<hi rend="small">ケツ</hi><hi rend="small">ノ</hi>所在<hi rend="small">ヲ</hi><hi rend="small">一</hi>　私云　痰<hi rend="small">タン</hi></ab>
 <ab xml:id="c009L08" type="column" n="L08">長流ノ水ノ如クニメ順行ヲタ</ab>
 <ab xml:id="c009L09" type="column" n="L09">ツトム大成論ニモミエタリ痰ハ</ab>
 <ab xml:id="c009L10" type="column" n="L10">津<hi rend="small">シン</hi>液<hi rend="small">エキ</hi>ノ化<hi rend="small">ケ</hi>ナリ津液トハ胃ノ</ab>
@@ -192,8 +192,8 @@
 <ab xml:id="c009L13" type="column" n="L13">トハ申也</ab>
 <ab xml:id="c009L14" type="column" n="L14">或ハ次ノタメニサソハレテ咽ニ上<unclear>リ</unclear></ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/9"/>
-<ab xml:id="c010R01" type="column" n="R01">或ハ氣ノ疑<hi rend="small">キヨウ｜トヽコホリ</hi>滞<hi rend="small">タイ</hi>ニヒカレテイヅ</ab>
-<ab xml:id="c010R02" type="column" n="R02">クニモトヾコヲルヲ也鬱<hi rend="small">ウツ</hi>結<hi rend="small">ケツ</hi>トハ鬱</ab>
+<ab xml:id="c010R01" type="column" n="R01">或ハ氣ノ疑<hi rend="small">キヨウ｜トヽコホリ</hi>帶<hi rend="small">タイ</hi>ニヒカレテイヅ</ab>
+<ab xml:id="c010R02" type="column" n="R02">クニモトヾコヲルフ也<unclear>爵</unclear><hi rend="small">ウツ</hi>結<hi rend="small">ケツ</hi>トハ<unclear>爵</unclear></ab>
 <ab xml:id="c010R03" type="column" n="R03">ハ木ノシゲル貞<hi rend="small">カタチ</hi>トミヘタリナニヽ</ab>
 <ab xml:id="c010R04" type="column" n="R04">テモシゲキ心也結トハムスボヲレ</ab>
 <ab xml:id="c010R05" type="column" n="R05">テアル心ナリウケテトレハ脉シ</ab>
@@ -201,21 +201,21 @@
 <ab xml:id="c010R07" type="column" n="R07">レハ沈<hi rend="small">チン</hi>滑<hi rend="small">クワツ</hi>ナルノ脉　止川貴生永</ab>
 <ab xml:id="c010R08" type="column" n="R08">○寸口ニアラハ頭額重ク痛ミ物ヲ</ab>
 <ab xml:id="c010R09" type="column" n="R09">カフリタルガ如肩<hi rend="small">羗独</hi>コワリ咽<hi rend="small">イン</hi>喉<hi rend="small">コウ</hi>胸<hi rend="small">キヨウ</hi></ab>
-<ab xml:id="c010R10" type="column" n="R10">中ニ痰ツカヘ寒シト知レ</ab>
-<ab xml:id="c010R11" type="column" n="R11">○関上ニアラハ痰<hi rend="small">半壳冥ト</hi>中脘ニアツマリ</ab>
-<ab xml:id="c010R12" type="column" n="R12">氣ノホリ下ラズ不<hi rend="small">木令苓</hi>食シ飽<hi rend="small">ハウ</hi></ab>
+<ab xml:id="c010R10" type="column" n="R10">中ニ痰ツカヘ寒ヽト知レ</ab>
+<ab xml:id="c010R11" type="column" n="R11">○関上ニアラハ痰<hi rend="small">半壳冥ト</hi>中脘<hi rend="small">久木令芐</hi>ニアツマリ</ab>
+<ab xml:id="c010R12" type="column" n="R12">氣ノホリ下ラズ不食シ飽<hi rend="small">ハウ</hi></ab>
 <ab xml:id="c010R13" type="column" n="R13">食<hi rend="small">シヨク</hi>スレバヲクビタチ口中ニス水</ab>
 <ab xml:id="c010R14" type="column" n="R14">タマルベシ</ab>
 <ab xml:id="c010L01" type="column" n="L01">○尺中ニ沈滑アラハヨキ脉也</ab>
-<ab xml:id="c010L02" type="column" n="L02">浮<hi rend="small">百</hi>濇<hi rend="small">芐知｜六</hi>實大<hi rend="small">六</hi>ナラハ腎水ヘリ</ab>
-<ab xml:id="c010L03" type="column" n="L03">相<hi rend="small">日</hi>次盛<hi rend="small">芐</hi>ニメ大便道力<hi rend="small"><unclear>覓</unclear>芐兵</hi>ハキ　煩<hi rend="small">ハヅラウ</hi></ab>
+<ab xml:id="c010L02" type="column" n="L02">浮<hi rend="small">百</hi>濇<hi rend="small">芐知</hi>實大<hi rend="small">六</hi>ナラハ腎水ヘリ</ab>
+<ab xml:id="c010L03" type="column" n="L03">相<hi rend="small">日</hi>次<hi rend="small">六</hi>盛<hi rend="small">芐</hi>ニメ大便道力<hi rend="small"><unclear>虎</unclear>芐兵</hi>ハキ　煩<hi rend="small">ハヅラヲ</hi></ab>
 <ab xml:id="c010L04" type="column" n="L04">ト　知ベシ</ab>
 <ab xml:id="c010L05" type="column" n="L05">○両尺ノ別</ab>
 <ab xml:id="c010L06" type="column" n="L06">左尺沈滑メ右尺微弱ニアル</ab>
 <ab xml:id="c010L07" type="column" n="L07">力ナキカノ様ナルハ足冷小便シ</ab>
-<ab xml:id="c010L08" type="column" n="L08">ゲ<hi rend="small">茴</hi>ク大<hi rend="small">竹</hi>便<hi rend="small">垂山茱</hi>汚<hi rend="small">蓮茴</hi>シヤスシト知ベシ</ab>
+<ab xml:id="c010L08" type="column" n="L08">ゲク<hi rend="small">苟竹圭山茱</hi>大便泻<hi rend="small">蓮苟</hi>シヤスシト知ベシ</ab>
 <ab xml:id="c010L09" type="column" n="L09">右尺實弦ニメ濡弱ニメキユル</ab>
-<ab xml:id="c010L10" type="column" n="L10">ガ様ナルハ必ス足ホメキ上<hi rend="small">崔</hi>氣<hi rend="small">百六<unclear>冉</unclear></hi>シ</ab>
+<ab xml:id="c010L10" type="column" n="L10">ガ様ナルハ必ス足ホメキ上<hi rend="small">崔</hi>氣<hi rend="small">百金子</hi>シ</ab>
 <ab xml:id="c010L11" type="column" n="L11">ヤスシト知ヘシ</ab>
 <ab xml:id="c010L12" type="column" n="L12">○右関脾脉之分别</ab>
 <ab xml:id="c010L13" type="column" n="L13">○右関サノミ實大ナラズサノミ</ab>
@@ -227,14 +227,14 @@
 <ab xml:id="c011R04" type="column" n="R04">ノツケラレヌガヨキ由<hi rend="small">ヨシ</hi>ヲ師<hi rend="small">シ</hi>説<hi rend="small">セツ</hi>ニ</ab>
 <ab xml:id="c011R05" type="column" n="R05">キヽヲキ候是ハ何<hi rend="small">イツ</hi>レ脉トナリ</ab>
 <ab xml:id="c011R06" type="column" n="R06">トモ名ガツク脉ハ皆<hi rend="small">ミナ</hi>病<hi rend="small">ヤム</hi>脉ニテ</ab>
-<ab xml:id="c011R07" type="column" n="R07">候也右関脉實大メ強<hi rend="small">ツヨキ</hi>ナラハ</ab>
-<ab xml:id="c011R08" type="column" n="R08">必胸<hi rend="small">ム子又実</hi>ツカヘ股<hi rend="small">ハラ</hi>脹<hi rend="small">木术｜ハル</hi>ノ心アルヘシ其</ab>
-<ab xml:id="c011R09" type="column" n="R09">上ニナヲ不<hi rend="small">术芍半</hi>食有ト知ベシ若其</ab>
+<ab xml:id="c011R07" type="column" n="R07">候也右関脉實<hi rend="small">木</hi>大メ強<hi rend="small">ツヨキ</hi>ナラハ</ab>
+<ab xml:id="c011R08" type="column" n="R08">必胸<hi rend="small">ム子又実</hi>ツカヘ<unclear>腹</unclear><hi rend="small">ハラ</hi>脹<hi rend="small">木｜ハル</hi>ノ心アルヘシ其</ab>
+<ab xml:id="c011R09" type="column" n="R09">上ニナヲ不<hi rend="small">木芍平</hi>食有ト知ベシ若其</ab>
 <ab xml:id="c011R10" type="column" n="R10">脉ニテヨク食<hi rend="small">崔</hi>事アリト云ハ</ab>
 <ab xml:id="c011R11" type="column" n="R11">必消<hi rend="small">セウ</hi>病<hi rend="small">ヘイ</hi>ノ心ニテヤスベシ又アマ</ab>
 <ab xml:id="c011R12" type="column" n="R12">リニ虚<hi rend="small">木</hi>細<hi rend="small">宿</hi>濇<hi rend="small">貴</hi>弱<hi rend="small">人</hi>ナラハ</ab>
 <ab xml:id="c011R13" type="column" n="R13">力ナヲス食事ニ味<hi rend="small">アヂハヒ</hi>ナクメ食シ</ab>
-<ab xml:id="c011R14" type="column" n="R14">テモ消<hi rend="small">ケ</hi>シカ子テ食スレハ<unclear>浮</unclear>シ</ab>
+<ab xml:id="c011R14" type="column" n="R14">テモ消<hi rend="small">ケ</hi>シカ子テ食スレハ<unclear>泻</unclear>シ</ab>
 <ab xml:id="c011L01" type="column" n="L01">ヤスカルベシト知也</ab>
 <ab xml:id="c011L02" type="column" n="L02">○左右之輕<hi rend="small">キヤウ</hi>重<hi rend="small">ジウ</hi></ab>
 <ab xml:id="c011L03" type="column" n="L03">左　血菽六筋十二菽　腎水</ab>
@@ -248,9 +248,9 @@
 <ab xml:id="c011L11" type="column" n="L11">故ニ火ニ法<hi rend="small">ノツトツ</hi>テシモヨリカミヲ</ab>
 <ab xml:id="c011L12" type="column" n="L12">營<hi rend="small">イトナム</hi>故寸口軟大関上中大尺</ab>
 <ab xml:id="c011L13" type="column" n="L13">中沈<hi rend="small">チン</hi>軟<hi rend="small">ナン</hi>ナルガヨシ</ab>
-<ab xml:id="c011L14" type="column" n="L14">○女ハ陰<hi rend="small">イン</hi>血<hi rend="small">ケ</hi>ヲ種<hi rend="small">タ子</hi>トメ生<hi rend="small">ル</hi>故<hi rend="small">ニ</hi>水<hi rend="small">ニ</hi></ab>
+<ab xml:id="c011L14" type="column" n="L14">○女ハ陰<hi rend="small">イニ</hi>血<hi rend="small">ケ</hi>ヲ種<hi rend="small">タ子</hi>トメ生ル故<hi rend="small">ニ</hi>水ニ</ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/11"/>
-<ab xml:id="c012R01" type="column" n="R01">法テ上ヨリ下ヲイトナム故<hi rend="small"><unclear>ニ</unclear></hi></ab>
+<ab xml:id="c012R01" type="column" n="R01">法テ上ヨリ下ヲイトナム故<unclear>ニ</unclear></ab>
 <ab xml:id="c012R02" type="column" n="R02">寸口軟弱関上中軟ニメ中濇</ab>
 <ab xml:id="c012R03" type="column" n="R03">滑ナルヨシ</ab>
 <ab xml:id="c012R04" type="column" n="R04">○女男ノ脉ヲ得ハ陰血虚シ</ab>
@@ -258,18 +258,18 @@
 <ab xml:id="c012R06" type="column" n="R06">○男女ノ脉ヲ得ハ陽氣虚シ</ab>
 <ab xml:id="c012R07" type="column" n="R07">易<hi rend="small">ヤスシ</hi><hi rend="small">レ</hi>感<hi rend="small">カンジ</hi><hi rend="small">二</hi>風寒<hi rend="small">ニ</hi><hi rend="small">一</hi>汗出ル病者ト</ab>
 <ab xml:id="c012R08" type="column" n="R08">スヘシ</ab>
-<ab xml:id="c012R09" type="column" n="R09">○四脉ヲ爲<hi rend="small">ス</hi><hi rend="small">レ</hi>祖<hi rend="small">ソ</hi>　私云</ab>
+<ab xml:id="c012R09" type="column" n="R09">○四脉ヲ為<hi rend="small">ス</hi><hi rend="small">レ</hi>祖<hi rend="small">ソト</hi>　私云</ab>
 <ab xml:id="c012R10" type="column" n="R10">祖ハヲヤカタトヨムナリ然者</ab>
-<ab xml:id="c012R11" type="column" n="R11">七表　八裏　九道トテ<unclear>卄</unclear>四</ab>
-<ab xml:id="c012R12" type="column" n="R12">脉其外脉ノ數ヲホシトイヘ</ab>
-<ab xml:id="c012R13" type="column" n="R13">トモ浮<hi rend="small">フ</hi>沈<hi rend="small">チン</hi>遅<hi rend="small">チ</hi>數<hi rend="small">サク</hi>ノ四脉ヲ以テ</ab>
+<ab xml:id="c012R11" type="column" n="R11">七表　八裏　九道トテ卄四</ab>
+<ab xml:id="c012R12" type="column" n="R12">脉其外脉ノ数ヲホシトイヘ</ab>
+<ab xml:id="c012R13" type="column" n="R13">トモ浮<hi rend="small">フ</hi>沈<hi rend="small">チン</hi>遅<hi rend="small">チ</hi>数<hi rend="small">サク</hi>ノ四脉ヲ以テ</ab>
 <ab xml:id="c012R14" type="column" n="R14">一切ノヲヤカタトスル義也</ab>
 <ab xml:id="c012L01" type="column" n="L01">有　風　有　積</ab>
 <ab xml:id="c012L02" type="column" n="L02">浮而　力　沈而　力</ab>
 <ab xml:id="c012L03" type="column" n="L03">无　虚　无　氣</ab>
 <ab xml:id="c012L04" type="column" n="L04">有　痛　有　熱</ab>
-<ab xml:id="c012L05" type="column" n="L05">遅而　力　數而　力</ab>
-<ab xml:id="c012L06" type="column" n="L06">无　冷　无　<unclear>奢</unclear></ab>
+<ab xml:id="c012L05" type="column" n="L05">遅而　力　数而　力</ab>
+<ab xml:id="c012L06" type="column" n="L06">无　冷　无　瘡</ab>
 <ab xml:id="c012L07" type="column" n="L07">私云</ab>
 <ab xml:id="c012L08" type="column" n="L08">有<hi rend="small">レ</hi>力无<hi rend="small">レ</hi>力トハタトヘハ浮ノ一</ab>
 <ab xml:id="c012L09" type="column" n="L09">脉ヲ以テ申スニ有<hi rend="small">レ</hi>力トハウ</ab>
@@ -277,12 +277,12 @@
 <ab xml:id="c012L11" type="column" n="L11">浮ノカタチヲ失セズメアル</ab>
 <ab xml:id="c012L12" type="column" n="L12">ヲハ有<hi rend="small">レ</hi>力ト云也無<hi rend="small">レ</hi>力トハウ</ab>
 <ab xml:id="c012L13" type="column" n="L13">ケテトレハ浮ニメヲセハシリソ</ab>
-<ab xml:id="c012L14" type="column" n="L14">イテキルマウナルヲ无力<unclear>ト</unclear>ハ</ab>
+<ab xml:id="c012L14" type="column" n="L14">イテキルマウナルヲ无<hi rend="small">レ</hi>力<unclear>ト</unclear>ハ</ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/12"/>
 <ab xml:id="c013R01" type="column" n="R01">申候タトヘハ今<hi rend="small">イマ</hi>コヽニ浮ニメ</ab>
-<ab xml:id="c013R02" type="column" n="R02">力アリテシカモ數ナル病者</ab>
+<ab xml:id="c013R02" type="column" n="R02">力アリテシカモ数ナル病者</ab>
 <ab xml:id="c013R03" type="column" n="R03">アルヘシ是ヲ分別スルニ浮ニ</ab>
-<ab xml:id="c013R04" type="column" n="R04">シテ力<hi rend="small">チカラ</hi>アルハ風又數ハ熱也</ab>
+<ab xml:id="c013R04" type="column" n="R04">シテ力<hi rend="small">チカラ</hi>アルハ風又数ハ熱也</ab>
 <ab xml:id="c013R05" type="column" n="R05">風ヲヒケハ熱氣サス物也其</ab>
 <ab xml:id="c013R06" type="column" n="R06">病ハ傷風ニヨリ熱氣サス</ab>
 <ab xml:id="c013R07" type="column" n="R07">物也ト知ベシ内経ニモ風ハモ</ab>
@@ -296,14 +296,14 @@
 <ab xml:id="c013L01" type="column" n="L01">アツクナリ或ハ先ホメキテ後</ab>
 <ab xml:id="c013L02" type="column" n="L02">サムクナルヲ云ナリ世上ニヲユ</ab>
 <ab xml:id="c013L03" type="column" n="L03">リサメト云病ノタクヒナリ左</ab>
-<ab xml:id="c013L04" type="column" n="L04">関沈弦メ數ナル脯<hi rend="small">ホ</hi>時<hi rend="small">シ｜サルノトキ</hi>腎主</ab>
+<ab xml:id="c013L04" type="column" n="L04">関沈弦メ数ナル脯<hi rend="small">ホ</hi>時<hi rend="small">シ｜サルノトキ</hi>腎主</ab>
 <ab xml:id="c013L05" type="column" n="L05">ノ地骨飲ノルイ夜中ノ潮熱也</ab>
 <ab xml:id="c013L06" type="column" n="L06">私云脯時トハサルノトキヲサス</ab>
 <ab xml:id="c013L07" type="column" n="L07">潮<hi rend="small">チヨウ</hi>熱トハウシホトヨム字也シホ</ab>
 <ab xml:id="c013L08" type="column" n="L08">ノサス様<hi rend="small">ヨウ</hi>ニ手足ヨリ熱サス也</ab>
-<ab xml:id="c013L09" type="column" n="L09">右関沈弦ニシテ數ナルハ暁<hi rend="small">ケウ</hi>天</ab>
+<ab xml:id="c013L09" type="column" n="L09">右関沈弦ニシテ数ナルハ暁<hi rend="small">ケウ</hi>天</ab>
 <ab xml:id="c013L10" type="column" n="L10">午前ノ潮<hi rend="small">テフ</hi>熱ナリ肺主之白</ab>
-<ab xml:id="c013L11" type="column" n="L11">虎ノルイ</ab>
+<ab xml:id="c013L11" type="column" n="L11"><unclear>虎</unclear>ノルイ</ab>
 <ab xml:id="c013L12" type="column" n="L12">○依<hi rend="small">テ</hi><hi rend="small">二</hi>左右ノ脉不同<hi rend="small">ニ</hi><hi rend="small">一</hi>知<hi rend="small">ル</hi><hi rend="small">二</hi>氣血虚</ab>
 <ab xml:id="c013L13" type="column" n="L13">實<hi rend="small">ヲ</hi><hi rend="small">一</hi></ab>
 <ab xml:id="c013L14" type="column" n="L14">寸心血ヲ主<hi rend="small">ツカサ</hi>トル</ab>
@@ -311,9 +311,9 @@
 <ab xml:id="c014R01" type="column" n="R01">左関肝血ヲフクム</ab>
 <ab xml:id="c014R02" type="column" n="R02">尺腎精ヲカクス</ab>
 <ab xml:id="c014R03" type="column" n="R03">已上三部共血液精汗ノウル</ab>
-<ab xml:id="c014R04" type="column" n="R04">ホイヲ主ル故<hi rend="small">ニ</hi>軟滑大ナル</ab>
+<ab xml:id="c014R04" type="column" n="R04">ホイヲ主ル故ニ軟滑大ナル</ab>
 <ab xml:id="c014R05" type="column" n="R05">心ハヨシ血ノ平ナル人也洪實</ab>
-<ab xml:id="c014R06" type="column" n="R06">大數ナルハ血ノ實シタル人也</ab>
+<ab xml:id="c014R06" type="column" n="R06">大数ナルハ血ノ實シタル人也</ab>
 <ab xml:id="c014R07" type="column" n="R07">虚細沈濇ナルハ血ノ虚シタ</ab>
 <ab xml:id="c014R08" type="column" n="R08">ル人也四物ノルイ</ab>
 <ab xml:id="c014R09" type="column" n="R09">寸肺　肺氣ヲ主ル</ab>
@@ -342,53 +342,53 @@
 <ab xml:id="c015R03" type="column" n="R03"><hi rend="small">レ</hi>上浮脉ハ肺ノ本脉ナリ秋ハ</ab>
 <ab xml:id="c015R04" type="column" n="R04">肺金ガ旺スル故ニテ候</ab>
 <ab xml:id="c015R05" type="column" n="R05">○冬微沈　私云　微ノ字ノ心</ab>
-<ab xml:id="c015R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c015R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故ニ</ab>
 <ab xml:id="c015R07" type="column" n="R07">沈ヲモテ冬ノ平脉ト定候</ab>
-<ab xml:id="c015R08" type="column" n="R08">○同等之脉寸関尺三部共大</ab>
-<ab xml:id="c015R09" type="column" n="R09">小浮沈遅數ヲナシクヒトシ</ab>
+<ab xml:id="c015R08" type="column" n="R08">○同等之脉寸関尺三部共<hi rend="small">ニ</hi>大</ab>
+<ab xml:id="c015R09" type="column" n="R09">小浮沈遅数ヲナシクヒトシ</ab>
 <ab xml:id="c015R10" type="column" n="R10">キヲ同等ノ脉ト申候陰</ab>
-<ab xml:id="c015R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハダ</hi>ワ</ab>
+<ab xml:id="c015R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハタ</hi>ワ</ab>
 <ab xml:id="c015R12" type="column" n="R12">ツラウトイヘトモ療治ニカヽウル</ab>
 <ab xml:id="c015R13" type="column" n="R13">ヘシ三部カワル〱不同ナルハ</ab>
 <ab xml:id="c015R14" type="column" n="R14">治シガタキモノナリ経云人ヤン</ab>
-<ab xml:id="c015L01" type="column" n="L01"><unclear>ク</unclear>ー<unclear>ヘ</unclear>ハハノセハキ用<gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/></ab>
+<ab xml:id="c015L01" type="column" n="L01"><unclear>タ</unclear><gap reason="illegible"/><unclear>ヘ</unclear>ハ<unclear>ハ</unclear><unclear>ノ</unclear>セハキ<unclear>脉</unclear><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/></ab>
 <pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/15"/>
 <ab xml:id="c016R01" type="column" n="R01">定ルコトニテ候</ab>
 <ab xml:id="c016R02" type="column" n="R02">○秋微浮　私云　微ノ字ノ心同</ab>
 <ab xml:id="c016R03" type="column" n="R03"><hi rend="small">レ</hi>上浮脉ハ肺ノ本脉ナリ秋ハ</ab>
 <ab xml:id="c016R04" type="column" n="R04">肺金ガ旺スル故ニテ候</ab>
 <ab xml:id="c016R05" type="column" n="R05">○冬微沈　私云　微ノ字ノ心</ab>
-<ab xml:id="c016R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故ニ</ab>
 <ab xml:id="c016R07" type="column" n="R07">沈ヲモテ冬ノ平脉ト定候</ab>
-<ab xml:id="c016R08" type="column" n="R08">○同等之脉寸関尺三部共大</ab>
-<ab xml:id="c016R09" type="column" n="R09">小浮沈遅數ヲナシクヒトシ</ab>
+<ab xml:id="c016R08" type="column" n="R08">○同等之脉寸関尺三部共<hi rend="small">ニ</hi>大</ab>
+<ab xml:id="c016R09" type="column" n="R09">小浮沈遅数ヲナシクヒトシ</ab>
 <ab xml:id="c016R10" type="column" n="R10">キヲ同等ノ脉ト申候陰</ab>
-<ab xml:id="c016R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハダ</hi>ワ</ab>
+<ab xml:id="c016R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハタ</hi>ワ</ab>
 <ab xml:id="c016R12" type="column" n="R12">ツラウトイヘトモ療治ニカヽウル</ab>
 <ab xml:id="c016R13" type="column" n="R13">ヘシ三部カワル〱不同ナルハ</ab>
 <ab xml:id="c016R14" type="column" n="R14">治シガタキモノナリ経云人ヤン</ab>
-<ab xml:id="c016L01" type="column" n="L01"><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/><unclear>ハ</unclear>ノ<unclear>セ</unclear>ハ<gap reason="illegible"/><unclear>用</unclear><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/></ab>
+<ab xml:id="c016L01" type="column" n="L01"><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/><unclear>ハ</unclear><unclear>ノ</unclear><unclear>セ</unclear>ハ<gap reason="illegible"/><unclear>脉</unclear><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/></ab>
 <pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/16"/>
 <ab xml:id="c017R01" type="column" n="R01">定ルコトニテ候</ab>
 <ab xml:id="c017R02" type="column" n="R02">○秋微浮　私云　微ノ字ノ心同</ab>
 <ab xml:id="c017R03" type="column" n="R03"><hi rend="small">レ</hi>上浮脉ハ肺ノ本脉ナリ秋ハ</ab>
 <ab xml:id="c017R04" type="column" n="R04">肺金ガ旺スル故ニテ候</ab>
 <ab xml:id="c017R05" type="column" n="R05">○冬微沈　私云　微ノ字ノ心</ab>
-<ab xml:id="c017R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c017R06" type="column" n="R06">同<hi rend="small">レ</hi>上沈腎ノ本脉ニテ候故ニ</ab>
 <ab xml:id="c017R07" type="column" n="R07">沈ヲモテ冬ノ平脉ト定候</ab>
-<ab xml:id="c017R08" type="column" n="R08">○同等之脉寸関尺三部共大</ab>
-<ab xml:id="c017R09" type="column" n="R09">小浮沈遅數ヲナシクヒトシ</ab>
+<ab xml:id="c017R08" type="column" n="R08">○同等之脉寸関尺三部共<hi rend="small">ニ</hi>大</ab>
+<ab xml:id="c017R09" type="column" n="R09">小浮沈遅数ヲナシクヒトシ</ab>
 <ab xml:id="c017R10" type="column" n="R10">キヲ同等ノ脉ト申候陰</ab>
-<ab xml:id="c017R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハダ</hi>ワ</ab>
+<ab xml:id="c017R11" type="column" n="R11">陽平和ノ脉ニテ候其人甚<hi rend="small">ハナハタ</hi>ワ</ab>
 <ab xml:id="c017R12" type="column" n="R12">ツラウトイヘトモ療治ニカヽウル</ab>
 <ab xml:id="c017R13" type="column" n="R13">ヘシ三部カワル〱不同ナルハ</ab>
 <ab xml:id="c017R14" type="column" n="R14">治シガタキモノナリ経云人ヤン</ab>
-<ab xml:id="c017L01" type="column" n="L01">デ脉ママサルハ生脉マレデ人ママ</ab>
+<ab xml:id="c017L01" type="column" n="L01">デ脉ママサルハ生脉マ<unclear>ン</unclear>デ人ママ</ab>
 <ab xml:id="c017L02" type="column" n="L02">ザルハ死ス此心トヒトシキカ脉</ab>
 <ab xml:id="c017L03" type="column" n="L03">ガ兎ニ角ニ肝要ナルト言詞ニ</ab>
 <ab xml:id="c017L04" type="column" n="L04">テ候</ab>
 <ab xml:id="c017L05" type="column" n="L05">○反常之脉</ab>
-<ab xml:id="c017L06" type="column" n="L06">人スクマカニテ脉ウワハシク　病</ab>
+<ab xml:id="c017L06" type="column" n="L06">人スクマカニメ脉ワヅラハシク　病</ab>
 <ab xml:id="c017L07" type="column" n="L07">人ノ脉平和ニセイタカキ人ノ</ab>
 <ab xml:id="c017L08" type="column" n="L08">脉ミジカク若キ人ノ脉トシヨ</ab>
 <ab xml:id="c017L09" type="column" n="L09">リノ如ク老人ノ脉若キ人ノゴ</ab>
@@ -396,38 +396,38 @@
 <ab xml:id="c017L11" type="column" n="L11">ノ脉沈實ナルハ皆病有ノ也</ab>
 <ab xml:id="c017L12" type="column" n="L12">私云脉ミジカクトハ寸関尺ノ</ab>
 <ab xml:id="c017L13" type="column" n="L13">三部ノ位ニヲヨハサルヲ云ナリ</ab>
-<ab xml:id="c017L14" type="column" n="L14">タトヘバハバノセバキ脉ナリナカ</ab>
+<ab xml:id="c017L14" type="column" n="L14">タトヘバハヾノセバキ脉ナリナカ</ab>
 <pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/17"/>
-<ab xml:id="c018R01" type="column" n="R01">キトハ三部ノ位ニアマルナ<unclear>リ</unclear><gap reason="illegible"/></ab>
+<ab xml:id="c018R01" type="column" n="R01">キトハ三部ノ位ニアマルナ<unclear>リ</unclear><unclear>ハ</unclear></ab>
 <ab xml:id="c018R02" type="column" n="R02">ノヒロキ脉也ワカクヲサナキモノ</ab>
-<ab xml:id="c018R03" type="column" n="R03">ノハ五六動ウクテサカンナル脉ガ</ab>
+<ab xml:id="c018R03" type="column" n="R03">ノハ五六動ウ<unclear>ツ</unclear>テサカンナル脉ガ</ab>
 <ab xml:id="c018R04" type="column" n="R04">ヨキナリ又老人ニ此脉アルハワ</ab>
 <ab xml:id="c018R05" type="column" n="R05">カキナリ老人ノ脉ハ四動或ハ</ab>
-<ab xml:id="c018R06" type="column" n="R06">三動半マテモクルシカラズ人々</ab>
+<ab xml:id="c018R06" type="column" n="R06">三動半マテモクルシカラズ人<unclear>々</unclear></ab>
 <ab xml:id="c018R07" type="column" n="R07">コノ脉ヲ若キモノニ得モワロク</ab>
 <ab xml:id="c018R08" type="column" n="R08">候肥タル人ハ脉沈ナルガヨク</ab>
-<ab xml:id="c018R09" type="column" n="R09">候其ユヘハ肉<hi rend="small">レ</hi>アツキニ依テ脉</ab>
-<ab xml:id="c018R10" type="column" n="R10">ガシワムナリ令浮ナルハアシク</ab>
+<ab xml:id="c018R09" type="column" n="R09">候其ユヘハ肉<hi rend="small">レ</hi>アワキニ依テ脉</ab>
+<ab xml:id="c018R10" type="column" n="R10">ガシワムナリ今浮ナルハアシク</ab>
 <ab xml:id="c018R11" type="column" n="R11">候痩タル人ハ肉ウスキニヨリ</ab>
-<ab xml:id="c018R12" type="column" n="R12">テ脉ガ浮ニナリ候令沈ニナ</ab>
+<ab xml:id="c018R12" type="column" n="R12">テ脉ガ浮ニナリ候今沈ニナ</ab>
 <ab xml:id="c018R13" type="column" n="R13">ルモ又ワロキ脉ニテ候由ヲ師</ab>
 <ab xml:id="c018R14" type="column" n="R14">説ニキヽヲキ申候也</ab>
-<ab xml:id="c018L01" type="column" n="L01">右條ミ盍静老翁<hi rend="small">ヲウ</hi>書注ス處<hi rend="small">ル</hi>ノ</ab>
+<ab xml:id="c018L01" type="column" n="L01">右條〱盍静老翁<hi rend="small">ヲウ</hi>書注ス處ノ</ab>
 <ab xml:id="c018L02" type="column" n="L02">一巻ナリ初心ノ学者ヲミチ</ab>
 <ab xml:id="c018L03" type="column" n="L03">ビカンガタメニ真名ノ字ヲヤハラ</ab>
 <ab xml:id="c018L04" type="column" n="L04">ゲ詞ヲ童蒙ノ耳ニイタルマ</ab>
-<ab xml:id="c018L05" type="column" n="L05">テヨク落シヌルヤウニカキヲカル</ab>
-<ab xml:id="c018L06" type="column" n="L06">ル間門弟是ヲ請誦メ脉　ヲ</ab>
+<ab xml:id="c018L05" type="column" n="L05">テヨク落シヌルマウニカキヲカル</ab>
+<ab xml:id="c018L06" type="column" n="L06">ル間門弟是ヲ諳誦メ脉　ヲ</ab>
 <ab xml:id="c018L07" type="column" n="L07">候ニ証々々備フサスノミコノ梓</ab>
 <ab xml:id="c018L08" type="column" n="L08">ニカヽル如クナリトテ彼翁ニ</ab>
 <ab xml:id="c018L09" type="column" n="L09">指南ヲウルモノ是ヲ書写セス</ab>
 <ab xml:id="c018L10" type="column" n="L10">ト云コトナシソレヨリ此名ヲサス</ab>
 <ab xml:id="c018L11" type="column" n="L11">ノミユト申傳侍ヘリタワフレゴ</ab>
-<ab xml:id="c018L12" type="column" n="L12">トノヤウニアレトモ全醫家ノ</ab>
-<ab xml:id="c018L13" type="column" n="L13">奥儀ナルモノ也令又是ヲ書</ab>
-<ab xml:id="c018L14" type="column" n="L14">写スル次ニ業師訓<hi rend="small">ノ</hi>詞<hi rend="small">ヲ</hi>私<hi rend="small">ト</hi>云</ab>
+<ab xml:id="c018L12" type="column" n="L12">トノマウニアレトモ全醫家ノ</ab>
+<ab xml:id="c018L13" type="column" n="L13">奥儀ナルモノ也今又是ヲ書</ab>
+<ab xml:id="c018L14" type="column" n="L14">写スル次ニ業師訓<hi rend="small">ノ</hi>詞<hi rend="small">ヲ</hi>私ト云</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/18"/>
-<ab xml:id="c019R01" type="column" n="R01">号メ書ヲクモノ也是<unclear>ヲ</unclear>ヲ</ab>
+<ab xml:id="c019R01" type="column" n="R01">号メ書ヲクモノ也是ナヲ</ab>
 <ab xml:id="c019R02" type="column" n="R02">奥亭ニ入シメン楷梯ニアラ</ab>
 <ab xml:id="c019R03" type="column" n="R03">サランヤ云云</ab>
 <ab xml:id="c019R04" type="label" n="R04">サスノミコ　全</ab>
@@ -440,9 +440,9 @@
 <ab xml:id="c019R11" type="column" n="R11">ニナシ血ノ下ル人ニアリ口傳</ab>
 <ab xml:id="c019L01" type="column" n="L01">玉ノスヘラカナルヲハスニニタリ</ab>
 <ab xml:id="c019L02" type="column" n="L02">痰ヲワツラウ人ニアリ口傳</ab>
-<ab xml:id="c019L03" type="column" n="L03">挙<hi rend="small">キヨ｜アゲ</hi>按<hi rend="small">アン｜ヲシ</hi>倶ニチカラツヨシ口傳</ab>
+<ab xml:id="c019L03" type="column" n="L03">挙<hi rend="small">キヨ｜アゲ</hi>按<hi rend="small">アレ｜ヲシ</hi>倶ニチカラツヨシ口傳</ab>
 <ab xml:id="c019L04" type="column" n="L04">弓ノツルノハリタルヲ押ニニタリ</ab>
-<ab xml:id="c019L05" type="column" n="L05">瘧ヲ煩人ニアリ此脉アラハ</ab>
+<ab xml:id="c019L05" type="column" n="L05"><unclear>瘧</unclear>ヲ煩人ニアリ此脉アラハ</ab>
 <ab xml:id="c019L06" type="column" n="L06">ルレハ必肝ノ蔵ノワツライト</ab>
 <ab xml:id="c019L07" type="column" n="L07">シルヘシ口傳</ab>
 <ab xml:id="c019L08" type="column" n="L08">キビシクトガル也冷ナリ熱ニ</ab>
@@ -450,20 +450,20 @@
 <ab xml:id="c019L10" type="column" n="L10">脉ミユレハ身ノ痛ムコト</ab>
 <ab xml:id="c019L11" type="column" n="L11">アルナリ口傳</ab>
 <ab xml:id="c019L12" type="column" n="L12">イカニモ大イニフトキナリ</ab>
-<ab xml:id="c019L13" type="column" n="L13">熱氣ノトキニ出ルナリイツレ</ab>
-<ab xml:id="c019L14" type="column" n="L14">モ心ノ蔵ニ熱氣アリ心得ベシ</ab>
+<ab xml:id="c019L13" type="column" n="L13">熱気ノトキニ出ルナリイツレ</ab>
+<ab xml:id="c019L14" type="column" n="L14">モ心ノ蔵ニ熱気アリ心得ヘシ</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/19"/>
 <ab xml:id="c020R01" type="label" n="R01">△八裡陰脉之事</ab>
-<ab xml:id="c020R02" type="column" n="R02">微<hi rend="small">ビ｜スコシ</hi>沈<hi rend="small">チン｜シツム</hi>緩<hi rend="small">クワン｜ユルシ</hi>濇<hi rend="small">シヨク｜ナズル</hi>遅<hi rend="small">チ｜オソシ</hi>伏<hi rend="small">フク｜フス</hi>濡<hi rend="small">ナン｜ヌル</hi>弱<hi rend="small">ジヤク｜ヨハシ</hi></ab>
+<ab xml:id="c020R02" type="column" n="R02">微<hi rend="small">ビ｜スコシ</hi>沈<hi rend="small">チン｜シツム</hi>緩<hi rend="small">クワン｜ユルシ</hi>濇<hi rend="small">シヨク｜ナズル</hi>遅<hi rend="small">チ｜オソシ</hi>伏<hi rend="small">フク｜フス</hi>濡<hi rend="small">ナン｜ヌルヽ</hi>弱<hi rend="small">ジヤク｜ヨハシ</hi></ab>
 <ab xml:id="c020R03" type="column" n="R03">イカニモヤワラカニ</ab>
 <ab xml:id="c020R04" type="column" n="R04">ウゴクナリ口傳</ab>
-<ab xml:id="c020R05" type="column" n="R05">押メハアマリウケテハ不<hi rend="small">レ</hi>及濕氣<hi rend="small">シツケ</hi></ab>
+<ab xml:id="c020R05" type="column" n="R05">押メハアマリウケテハ不<hi rend="small">レ</hi>及湿気<hi rend="small">シツケ</hi></ab>
 <ab xml:id="c020R06" type="column" n="R06">ヲ煩フ人ニアリ口傳</ab>
 <ab xml:id="c020R07" type="column" n="R07">ユルリ〱トウゴイテヤワラ</ab>
-<ab xml:id="c020R08" type="column" n="R08">カナリ口傳重ミ在<hi rend="small">レ</hi>之</ab>
+<ab xml:id="c020R08" type="column" n="R08">カナリ口傳重々在<hi rend="small">レ</hi>之</ab>
 <ab xml:id="c020R09" type="column" n="R09">チリ〱ト<unclear>スコ</unclear>ニカナリ</ab>
 <ab xml:id="c020R10" type="column" n="R10">血虚ノ人ニアリ此脉ア</ab>
-<ab xml:id="c020R11" type="column" n="R11">ラハルレハ大変也</ab>
+<ab xml:id="c020R11" type="column" n="R11">ラハルレハ大<unclear>変</unclear>也</ab>
 <ab xml:id="c020R12" type="column" n="R12">一息三至冷也</ab>
 <ab xml:id="c020R13" type="column" n="R13">三部ニヲボヘガタシ筋ノ下</ab>
 <ab xml:id="c020R14" type="column" n="R14">ヘカクレテ指ニヲボヘガタシ</ab>
@@ -473,31 +473,31 @@
 <ab xml:id="c020L04" type="column" n="L04">カウコトナシ口傳</ab>
 <ab xml:id="c020L05" type="label" n="L05">△九道脉之事陰陽相<hi rend="small">アヒ</hi>兼<hi rend="small">カ子タル</hi>也</ab>
 <ab xml:id="c020L06" type="column" n="L06">長促ハ陽余ハ陰脉也</ab>
-<ab xml:id="c020L07" type="column" n="L07">長<hi rend="small">チヤウ｜ナガシ</hi>短<hi rend="small">タン｜ミチカシ</hi>虚<hi rend="small">キヨ｜ウツケタリ</hi>促<hi rend="small">ソク｜ハヤシ</hi></ab>
-<ab xml:id="c020L08" type="column" n="L08">牢<hi rend="small">ラウ｜カタシ</hi>代<hi rend="small">ダイ｜カワル</hi>動<hi rend="small">トウ｜ウゴク</hi>細<hi rend="small">サイ｜ホソシ</hi><hi rend="small">コママカ</hi></ab>
+<ab xml:id="c020L07" type="column" n="L07">長<hi rend="small">チヤウ｜ナガシ</hi>短<hi rend="small">タン｜ミチカシ</hi>虚<hi rend="small">キヨ｜ウツケタリ</hi>促<hi rend="small"><unclear>ソ</unclear>｜ハヤシ</hi></ab>
+<ab xml:id="c020L08" type="column" n="L08">牢<hi rend="small">ラウ｜カタシ</hi>代<hi rend="small">タイ｜カワル</hi>動<hi rend="small">トウ｜ウゴク</hi>細<hi rend="small">サイ｜ホソシ</hi><hi rend="small">コママカ</hi></ab>
 <ab xml:id="c020L09" type="column" n="L09">字ノ如シ尺外ヘナカクヲトル也</ab>
 <ab xml:id="c020L10" type="column" n="L10">此脉アラハルレハ身痛ム</ab>
 <ab xml:id="c020L11" type="column" n="L11">コトアリ口傳陽脉也</ab>
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055146/canvas/20"/>
-<ab xml:id="c021R01" type="column" n="R01">字ノ心也指ノ兩辺ニア</ab>
+<ab xml:id="c021R01" type="column" n="R01">字ノ心也指ノ<unclear>両</unclear>辺ニア</ab>
 <ab xml:id="c021R02" type="column" n="R02">タツテ指ノ腹ニハヲホヘガ</ab>
 <ab xml:id="c021R03" type="column" n="R03">タシ此脉ハムツカシヽ</ab>
 <ab xml:id="c021R04" type="column" n="R04">チカラナクイカニモウツ</ab>
 <ab xml:id="c021R05" type="column" n="R05">カリトウゴクナリ口傳</ab>
 <ab xml:id="c021R06" type="column" n="R06">陽脉ナリハヤクタキルヽ</ab>
 <ab xml:id="c021R07" type="column" n="R07">也又積ノ人ニアリ難<hi rend="small">レ</hi>治</ab>
-<ab xml:id="c021R08" type="column" n="R08">ヲソクヌキルヽ也氣ノムス</ab>
+<ab xml:id="c021R08" type="column" n="R08">ヲソク<unclear>ヌ</unclear>キルヽ也気ノムス</ab>
 <ab xml:id="c021R09" type="column" n="R09">ホヽレトヽコヲル人ト又積</ab>
 <ab xml:id="c021R10" type="column" n="R10">聚ヲ煩人ニ在之也　死</ab>
 <ab xml:id="c021R11" type="column" n="R11">スルニハアラス口傳</ab>
-<ab xml:id="c021R12" type="column" n="R12">ツヽミノカワヲ押テヌタヲ</ab>
+<ab xml:id="c021R12" type="column" n="R12">ツヽミノカワヲ押テタヲ</ab>
 <ab xml:id="c021R13" type="column" n="R13">マヌ脉也治シガタシ口傳</ab>
 <ab xml:id="c021R14" type="column" n="R14">トク〱トヲウチニヨノ脉</ab>
 <ab xml:id="c021L01" type="column" n="L01">アラワルヽナリ治シガタシ</ab>
-<ab xml:id="c021L02" type="column" n="L02">サマミメヲ其マヽサグルニ</ab>
+<ab xml:id="c021L02" type="column" n="L02">サマヽメヲ其マヽサグルニ</ab>
 <ab xml:id="c021L03" type="column" n="L03">ニタリ愈カタシ</ab>
 <ab xml:id="c021L04" type="column" n="L04">ミタレタルイトヲサクルニ</ab>
-<ab xml:id="c021L05" type="column" n="L05">ニタリ氣ノ冷タル也口傳</ab>
+<ab xml:id="c021L05" type="column" n="L05">ニタリ気ノ冷タル也口傳</ab>
 <ab xml:id="c021L06" type="label" n="L06">以上廿四節之脉是也</ab>
 <ab xml:id="c021L07" type="subscription" n="L07">延寶八年申五月中旬</ab>
 <ab xml:id="c021L08" type="subscription" n="L08">板</ab>
